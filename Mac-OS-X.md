@@ -1,4 +1,4 @@
-# How to connect to boot2Docker from Docker UI.
+### How to connect to Boot2Docker from Docker UI.
 
 By default Boot2Docker runs Docker with TLS enabled. It auto-generates certificates and copies them to ~/.boot2docker/certs. To allow Docker UI to connect to Docker Remote API, first we need to install and allow Chrome to use those credentials.
 * First, to make Chrome trust in the auto-generated CA. Execute this command to add the new CA to your Certificate Trust Settings in your Keychain:
