@@ -1,4 +1,4 @@
-## How to connect to Boot2Docker from Docker UI
+## How to connect Docket Remote API from Docker UI
 
 ###Linux with systemd (Ubuntu 15.04)
 
