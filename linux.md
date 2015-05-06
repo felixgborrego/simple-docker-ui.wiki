@@ -1,6 +1,6 @@
 ## How to connect Docket Remote API from Docker UI
 
-###Linux with systemd (Ubuntu 15.04)
+###Linux with systemd (Ubuntu 15.04, Debian 8,...)
 
 Using systemd, we'll need to enable a systemd socket to access the Docker remote API:
 
