@@ -18,7 +18,7 @@ Service=docker.service
 WantedBy=sockets.target
 ```
 
-* Register the new System http socket and restart docker
+* Register the new systemd http socket and restart docker
 ```
 systemctl enable docker-tcp.socket
 systemctl stop docker
