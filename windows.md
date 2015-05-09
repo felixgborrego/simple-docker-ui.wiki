@@ -1,6 +1,6 @@
 ## How to connect Docker UI with the Docket Remote API on Windows 
 
-The easiest way to connect toDocker Remote API is by disabling TLS.
+The easiest way to connect to Docker Remote API is by disabling TLS.
 To do so, you need to:
 
 * Log into the boot2docker virtual machine:
