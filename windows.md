@@ -7,9 +7,9 @@ To do so, you need to:
 
 ```boot2docker ssh```
 
-* Add ```DOCKER_TLS=no``` to the file ```/var/lib/boot2docker/profile``` (may not exist)
+* Add ```export DOCKER_TLS=no``` to the file ```/var/lib/boot2docker/profile``` (may not exist)
 
-```echo "DOCKER_TLS=no" | sudo tee /var/lib/boot2docker/profile```
+```echo "export DOCKER_TLS=no" | sudo tee /var/lib/boot2docker/profile```
 
 * Restart boot2docker
 
