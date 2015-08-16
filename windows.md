@@ -8,7 +8,7 @@ Docker-machine runs the default Docker with TLS enabled. To be able to connect t
 
 ![](https://raw.githubusercontent.com/felixgborrego/docker-ui-chrome-app/master/docs/windows/0_windows_docker_config.png)
 
- * Before installing, we need to packege the certificate as ```.pfx```:
+ * Before installing, we need to package the certificate as ```.pfx```:
 
 ```
     cd C:\\Users\\borre\\.docker\\machine\\machines\\default
@@ -26,8 +26,8 @@ Docker-machine runs the default Docker with TLS enabled. To be able to connect t
 
 ![](https://raw.githubusercontent.com/felixgborrego/docker-ui-chrome-app/master/docs/windows/2_windows_manager_install_pfx.png)
 
-After installing, we need to restart Chrome. Now you should be able to connect to your docker remote api, try:
-```https://192.168.99.100:2376/_ping``` 
+After installing, we need to restart Chrome (make sure all Chrome instances were closed). After that you should be able to connect to your docker remote api, try: ```https://192.168.99.100:2376/_ping```
+
  
 ## How to connect Docker UI using Boot2Docker on Windows 
 
