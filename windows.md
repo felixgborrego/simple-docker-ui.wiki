@@ -1,6 +1,31 @@
-## How to connect Docker UI using docker-machine on Windows 
+## How to connect Docker UI using docker-machine on Windows.
 
-TODO
+WIP 
+
+Docker-machine runs the default Docker with TLS enabled. We need to install the certificates used by Docker in Chrome to be able to connect to the Docker Remote API. 
+
+ * Use ```docker-machine config default``` to find out where is the certificate we need to import in Chrome and the url to connect. In the screenshop below the connection url is ```https://192.168.99.100:2376``` and the certificates are located in ```C:\\Users\\borre\\.docker\\machine\\machines\\default```
+
+![](https://raw.githubusercontent.com/felixgborrego/docker-ui-chrome-app/master/docs/windows/0_windows_docker_config.png)
+
+If you try this url you will see an authentication error.
+
+ * Build the certificate to install in Chrome using openssl:
+
+```
+    cd C:\\Users\\borre\\.docker\\machine\\machines\\default
+    cat cert.pem ca.pem >> clientcertchain.pem
+    openssl pkcs12 -inkey key.pem -in clientcertchain.pem -export -out import.pfx
+```
+
+ * To install the certificate go to Chrome Settings/Show Advanced Settings/Manage Certificates:
+
+ 
+ * TODO  
+
+![](https://raw.githubusercontent.com/felixgborrego/docker-ui-chrome-app/master/docs/windows/1_windows_manager_certs.png)
+
+
 
 ## How to connect Docker UI using Boot2Docker on Windows 
 
