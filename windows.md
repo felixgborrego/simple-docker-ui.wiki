@@ -2,13 +2,11 @@
 
 Warning: WIP 
 
-Docker-machine runs the default Docker with TLS enabled. We need to install the certificates used by Docker in Chrome to be able to connect to the Docker Remote API. 
+Docker-machine runs the default Docker with TLS enabled. To be able to connect to the Docker Remote API, we need to install the certificates used by Docker in Chrome. 
 
- * Use ```docker-machine config default``` to find out where is the certificate we need to import in Chrome and the url to connect. In the screenshop below the connection url is ```https://192.168.99.100:2376``` and the certificates are located in ```C:\\Users\\borre\\.docker\\machine\\machines\\default```
+ * Use ```docker-machine config default``` to find out where are the certificates we need to import in Chrome and the url to connect. In the screenshot below, the connection url is ```https://192.168.99.100:2376``` and the certificates are located in ```C:\\Users\\borre\\.docker\\machine\\machines\\default```
 
 ![](https://raw.githubusercontent.com/felixgborrego/docker-ui-chrome-app/master/docs/windows/0_windows_docker_config.png)
-
-If you try this url you will see an authentication error.
 
  * Before installing, we need to packege the certificate as ```.pfx```, we can use for that openssl:
 
