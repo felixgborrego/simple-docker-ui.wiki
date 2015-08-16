@@ -30,7 +30,7 @@ Docker-machine runs the default Docker with TLS enabled. To be able to connect t
 After installing, we need to restart Chrome (make sure all Chrome instances were closed). After that you should be able to connect to your docker remote api, try: ```https://192.168.99.100:2376/_ping```
 
  
-## How to connect Docker UI using Boot2Docker on Windows  <a name="boot2docker "></a>
+## How to connect Docker UI using Boot2Docker on Windows  <a name="boot2docker"></a>
 
 The easiest way to connect to Docker Remote API is by disabling TLS.
 To do so, you need to:
