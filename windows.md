@@ -1,5 +1,5 @@
 * [Using docker-machine](#docker-machine)
-* [Using boot2docker](#boot2docker )
+* [Using boot2docker](#boot2docker)
 
 ## How to connect Docker UI using docker-machine on Windows. <a name="docker-machine"></a>
 
