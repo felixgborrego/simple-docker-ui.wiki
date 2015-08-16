@@ -8,7 +8,7 @@ Docker-machine runs the default Docker with TLS enabled. To be able to connect t
 
 ![](https://raw.githubusercontent.com/felixgborrego/docker-ui-chrome-app/master/docs/windows/0_windows_docker_config.png)
 
- * Before installing, we need to packege the certificate as ```.pfx```, we can use for that openssl:
+ * Before installing, we need to packege the certificate as ```.pfx```:
 
 ```
     cd C:\\Users\\borre\\.docker\\machine\\machines\\default
@@ -16,7 +16,7 @@ Docker-machine runs the default Docker with TLS enabled. To be able to connect t
     openssl pkcs12 -inkey key.pem -in clientcertchain.pem -export -out import.pfx
 ```
 
- * To install the certificate go to Chrome Settings/Show Advanced Settings/Manage Certificates:
+ * To import the certificate in Chrome go to Settings/Show Advanced Settings/Manage Certificates:
 
    * Import the Docker CA as a "Trusted Root Certification Authorities"
 
