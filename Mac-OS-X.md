@@ -12,9 +12,8 @@ By default Docker runs with TLS enabled. It auto-generates certificates and copi
 
      ```security import ~/.docker/machine/certs/cert.pem -k ~/Library/Keychains/login.keychain```
 
-* Figure out the assigned ip by executing ```cat ~/.docker/machine/machines/default/config.json | grep IPAddress```
-Open your browser and verify you can connect to https://192.168.99.100:2376/_ping (this will ask for your certificate the first time, and you may need to restart chrome)
-Try to reconnect!
+* Figure out the assigned ip and port by executing ```docker-machine env default```.
+Open your browser and verify Chrome can connect to the ```DOCKER_HOST```, example: https://192.168.99.100:2376/_ping (this will ask for your certificate the first time, and you may need to restart chrome)
 
 
 ### How to connect using Boot2Docker
