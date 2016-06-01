@@ -36,3 +36,10 @@ You need to enable Docker Remote API. To do so you need to:
 * Restart the Docker service using:
 ```sudo service docker restart```
 * Open your browser and verify you can connect to http://localhost:2375/_ping
+
+### Docker (easy!)
+* Download: ```docker pull jarkt/docker-remote-api```
+* Run: ```docker run -p 2375:2375 -v /var/run/docker.sock:/var/run/docker.sock --name docker-remote-api jarkt/docker-remote-api```
+* Start/Stop   
+Start: ```docker start docker-remote-api```   
+Stop: ```docker stop docker-remote-api```   
