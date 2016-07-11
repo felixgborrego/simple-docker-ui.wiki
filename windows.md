@@ -14,7 +14,7 @@ Docker-machine runs the default Docker with TLS enabled. To be able to connect t
 ```
     cd C:\\Users\\borre\\.docker\\machine\\machines\\default
     cat cert.pem ca.pem >> clientcertchain.pem
-    openssl pkcs12 -inkey key.pem -in clientcertchain.pem -export -out import.pfx
+    openssl pkcs12 -inkey key.pem -in clientcertchain.pem -export -out import.pfx -passout pass:<Password>
 ```
 
  * To import the certificate in Chrome go to Settings/Show Advanced Settings/Manage Certificates:
