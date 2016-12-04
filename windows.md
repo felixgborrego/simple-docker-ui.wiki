@@ -1,4 +1,4 @@
-This page describes how to connect the Chrome version of SimpleDockerUI to Docker, if you are using the native Desktop version you can check [Windows Desktop version](windows_desktop).
+This page describes how to connect the Chrome version of SimpleDockerUI to Docker, if you are using the native Desktop version you can check [Windows Desktop version](Windows-Desktop).
  
 * [Using docker-machine](#docker-machine)
 * [Using boot2docker](#boot2docker)
