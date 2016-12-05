@@ -1,13 +1,13 @@
 # Desktop native Version
 
-[Use Docker UI on Windows(Installable version)](Windows-Desktop)
+[Use Docker UI on Windows (Installable version)](Windows-Desktop)
 
-[Use Docker UI on OS X(Installable version)](osx-desktop)
+[Use Docker UI on OS X (Installable version)](osx-desktop)
 
 # Chrome Version
 
-[Use Docker UI on OS X(Chrome version)](Mac-OS-X)
+[Use Docker UI on OS X (Chrome version)](Mac-OS-X)
 
-[Use Docker UI on Linux(Chrome version)](linux)
+[Use Docker UI on Linux (Chrome version)](linux)
 
-[Use Docker UI on Windows(Chrome version)](windows)
+[Use Docker UI on Windows (Chrome version)](windows)
