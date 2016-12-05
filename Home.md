@@ -1,6 +1,6 @@
 # Desktop native Version
 
-[Use Docker UI on Windows (Installable version)](Windows-Desktop)
+[Use Docker UI on Windows (Installable version)](Windows-installable-Desktop-version)
 
 [Use Docker UI on OS X (Installable version)](OS-X-Installable-Desktop-version)
 
