@@ -2,7 +2,7 @@
 
 [Use Docker UI on Windows (Installable version)](Windows-Desktop)
 
-[Use Docker UI on OS X (Installable version)](osx-desktop)
+[Use Docker UI on OS X (Installable version)](OS-X-Installable-Desktop-version)
 
 # Chrome Version
 
