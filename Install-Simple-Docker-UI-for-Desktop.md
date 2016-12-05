@@ -1,4 +1,1 @@
-# Sorry, Still not ready :(
-
-The native version of Simple Docker UI will be available soon.
-
+There is an early version available for Windows and OS X at [releases](https://github.com/felixgborrego/docker-ui-chrome-app/releases).
