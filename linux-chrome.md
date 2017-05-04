@@ -1,7 +1,8 @@
 ## How to connect Docker UI with the Docker Remote API 
 
 We'll need to enable the Docker Remote API, but first make sure Docker daemon is up an running using ```docker info```.
-###Linux with systemd (Ubuntu 15.04, Debian 8,...)
+
+### Linux with systemd (Ubuntu 15.04, Debian 8,...)
 
 Using systemd, we'll need to enable a systemd socket to access the Docker remote API:
 
